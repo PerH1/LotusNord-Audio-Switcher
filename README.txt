@@ -1,3 +1,5 @@
+LotusNord Audio Switcher — A Windows app that automatically switches your microphone and audio output when joining or leaving Microsoft Teams meetings in Chrome.
+
 UPDATE: Exit the old tray app first (Avsluta). Run Install.cmd. Reload the existing installed Chrome extension at chrome://extensions, then restart Chrome completely. Choose Auto in tray.
 LotusNord Audio Switcher 0.3 - Windows 11 / Chrome
 1. Extract the entire ZIP. Run Install.cmd as your normal Windows user.
